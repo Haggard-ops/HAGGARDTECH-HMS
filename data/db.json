@@ -1,0 +1,500 @@
+{
+  "branches": [
+    {
+      "code": "KLA-01",
+      "name": "Kampala HQ Node",
+      "location": "Kampala Central",
+      "status": "Online",
+      "revenueToday": 8560000
+    }
+  ],
+  "inventory": [
+    {
+      "id": "DRG-001",
+      "name": "Coartem 20/120mg (Artemether/Lumefantrine)",
+      "category": "Antimalarial",
+      "stock": 440,
+      "minStock": 50,
+      "price": 18000,
+      "vendor": "Novartis Uganda",
+      "shelfLocation": "Aisle A - Shelf 3",
+      "expiryDate": "2027-05-15"
+    },
+    {
+      "id": "DRG-002",
+      "name": "Paracetamol 500mg Tablets",
+      "category": "Analgesic",
+      "stock": 1200,
+      "minStock": 200,
+      "price": 2000,
+      "vendor": "Kampala Pharmaceutical Ind.",
+      "shelfLocation": "Aisle B - Shelf 1",
+      "expiryDate": "2026-04-12"
+    },
+    {
+      "id": "DRG-003",
+      "name": "Amoxicillin 250mg Capsules",
+      "category": "Antibiotic",
+      "stock": 80,
+      "minStock": 100,
+      "price": 25000,
+      "vendor": "Abacus Pharma Ltd",
+      "shelfLocation": "Aisle A - Shelf 5",
+      "expiryDate": "2026-08-20"
+    }
+  ],
+  "patients": [
+    {
+      "id": "PT-2026-0001",
+      "name": "Kintu Moses",
+      "phone": "+256 782 111222",
+      "age": 45,
+      "gender": "Male",
+      "status": "Consulted",
+      "history": [],
+      "prescriptions": [],
+      "labTests": []
+    },
+    {
+      "id": "PT-2026-0002",
+      "name": "Nalwanga Proscovia",
+      "phone": "+256 701 555666",
+      "age": 28,
+      "gender": "Female",
+      "status": "Triage Pending",
+      "history": [],
+      "prescriptions": [],
+      "labTests": []
+    },
+    {
+      "id": "PT-2026-0003",
+      "name": "Mugisha Emmanuel",
+      "phone": "+256 752 999000",
+      "age": 34,
+      "gender": "Male",
+      "status": "Waiting for Doctor",
+      "history": [],
+      "prescriptions": [],
+      "labTests": []
+    }
+  ],
+  "appointments": [
+    {
+      "id": "APP-9011",
+      "patientName": "James Okello",
+      "doctorName": "Dr. Sarah",
+      "department": "General Medicine",
+      "date": "2026-06-29",
+      "time": "11:00 AM",
+      "status": "Confirmed"
+    },
+    {
+      "id": "APP-9012",
+      "patientName": "Amina Nabuuma",
+      "doctorName": "Dr. Grace",
+      "department": "Obstetrics & Gynecology",
+      "date": "2026-06-29",
+      "time": "11:30 AM",
+      "status": "Confirmed"
+    },
+    {
+      "id": "APP-9013",
+      "patientName": "Peter Ochen",
+      "doctorName": "Dr. James",
+      "department": "Pediatrics",
+      "date": "2026-06-29",
+      "time": "12:00 PM",
+      "status": "Confirmed"
+    }
+  ],
+  "employees": [
+    {
+      "id": "EMP-001",
+      "name": "Dr. Sarah Nabatanzi",
+      "role": "Doctor",
+      "attendanceToday": null
+    },
+    {
+      "id": "EMP-002",
+      "name": "Dr. Grace Atwine",
+      "role": "Doctor",
+      "attendanceToday": null
+    },
+    {
+      "id": "EMP-003",
+      "name": "Ronald Kasule",
+      "role": "Lab Tech",
+      "attendanceToday": null
+    },
+    {
+      "id": "EMP-004",
+      "name": "Patience Kemigisha",
+      "role": "Pharmacist",
+      "attendanceToday": null
+    },
+    {
+      "id": "EMP-005",
+      "name": "Nurse Allen Nakintu",
+      "role": "Nurse",
+      "attendanceToday": null
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EQP-5501",
+      "name": "Mindray Hematology Analyzer",
+      "category": "Laboratory",
+      "status": "Operational",
+      "lastCalibrated": "2026-05-15",
+      "nextCalibration": "2026-08-15"
+    },
+    {
+      "id": "EQP-5502",
+      "name": "Snohetta Ultrasound Scanner",
+      "category": "Radiology",
+      "status": "Calibration Due",
+      "lastCalibrated": "2026-02-10",
+      "nextCalibration": "2026-05-10"
+    }
+  ],
+  "ambulances": [
+    {
+      "id": "AMB-01",
+      "driver": "Ssenyonga Paul",
+      "status": "Busy",
+      "locationName": "Mulago Roundabout",
+      "lat": 0.3302,
+      "lng": 32.5761
+    },
+    {
+      "id": "AMB-02",
+      "driver": "Oketch Francis",
+      "status": "Idle",
+      "locationName": "Kampala HQ Node",
+      "lat": 0.3476,
+      "lng": 32.5825
+    }
+  ],
+  "auditLogs": [
+    {
+      "timestamp": "2026-07-02 02:12:11",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to System Administrator"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:29",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Super Admin / CEO"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:25",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Patient Portal"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:25",
+      "user": "patient",
+      "action": "RBAC Access Denied (403)",
+      "detail": "Blocked access to: dashboard-exec (module: dashboard)"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:18",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Lab Technician"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:18",
+      "user": "laboratory",
+      "action": "RBAC Access Denied (403)",
+      "detail": "Blocked access to: dashboard-exec (module: dashboard)"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:14",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Registered Nurse (RN)"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:14",
+      "user": "nurse",
+      "action": "RBAC Access Denied (403)",
+      "detail": "Blocked access to: dashboard-exec (module: dashboard)"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:09",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Medical Doctor (MD)"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:09",
+      "user": "doctor",
+      "action": "RBAC Access Denied (403)",
+      "detail": "Blocked access to: dashboard-exec (module: dashboard)"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:05",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Human Resource (HR)"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:05",
+      "user": "hr",
+      "action": "RBAC Access Denied (403)",
+      "detail": "Blocked access to: dashboard-exec (module: dashboard)"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:00",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Hospital Administrator"
+    },
+    {
+      "timestamp": "2026-07-02 00:10:00",
+      "user": "hospital_admin",
+      "action": "RBAC Access Denied (403)",
+      "detail": "Blocked access to: dashboard-exec (module: dashboard)"
+    },
+    {
+      "timestamp": "2026-07-02 00:00:05",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Super Admin / CEO"
+    },
+    {
+      "timestamp": "2026-07-02 00:00:01",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Hospital Administrator"
+    },
+    {
+      "timestamp": "2026-07-02 00:00:01",
+      "user": "hospital_admin",
+      "action": "RBAC Access Denied (403)",
+      "detail": "Blocked access to: dashboard-exec (module: dashboard)"
+    },
+    {
+      "timestamp": "2026-07-01 23:59:57",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Super Admin / CEO"
+    },
+    {
+      "timestamp": "2026-07-01 23:53:50",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Pharmacist"
+    },
+    {
+      "timestamp": "2026-07-01 23:53:49",
+      "user": "pharmacy",
+      "action": "RBAC Access Denied (403)",
+      "detail": "Blocked access to: dashboard-exec (module: dashboard)"
+    },
+    {
+      "timestamp": "2026-07-01 02:31:40",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Super Admin / CEO"
+    },
+    {
+      "timestamp": "2026-07-01 02:31:20",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Procurement Specialist"
+    },
+    {
+      "timestamp": "2026-07-01 02:31:20",
+      "user": "procurement",
+      "action": "RBAC Access Denied (403)",
+      "detail": "Blocked access to: dashboard-exec (module: dashboard)"
+    },
+    {
+      "timestamp": "2026-07-01 01:46:27",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Pharmacist"
+    },
+    {
+      "timestamp": "2026-07-01 00:57:06",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Cashier / Billing"
+    },
+    {
+      "timestamp": "2026-07-01 00:56:39",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Pharmacist"
+    },
+    {
+      "timestamp": "2026-07-01 00:56:08",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Lab Technician"
+    },
+    {
+      "timestamp": "2026-07-01 00:04:58",
+      "user": "Super Admin",
+      "action": "Security Policy Toggle",
+      "detail": "Switched policy policy-claims to ENABLED"
+    },
+    {
+      "timestamp": "2026-07-01 00:04:49",
+      "user": "Super Admin",
+      "action": "Security Policy Toggle",
+      "detail": "Switched policy policy-claims to DISABLED"
+    },
+    {
+      "timestamp": "2026-07-01 00:03:55",
+      "user": "Super Admin",
+      "action": "IAM Update",
+      "detail": "Updated user record for USR-8801"
+    },
+    {
+      "timestamp": "2026-06-30 22:01:42",
+      "user": "Super Admin",
+      "action": "IAM Update",
+      "detail": "Updated user record for USR-8801"
+    },
+    {
+      "timestamp": "2026-06-30 21:38:11",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Super Admin / CEO"
+    },
+    {
+      "timestamp": "2026-06-30 21:38:01",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Receptionist / Nurse"
+    },
+    {
+      "timestamp": "2026-06-30 21:37:54",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Medical Doctor (MD)"
+    },
+    {
+      "timestamp": "2026-06-30 21:37:44",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Pharmacist"
+    },
+    {
+      "timestamp": "2026-06-30 21:37:30",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Lab Technician"
+    },
+    {
+      "timestamp": "2026-06-30 21:37:19",
+      "user": "System",
+      "action": "Session Switch",
+      "detail": "Switched active profile to Cashier / Billing"
+    }
+  ],
+  "marketingRequests": [],
+  "admin_hospitals": [
+    {
+      "code": "HSP-001",
+      "name": "Kampala Main Hospital",
+      "location": "Kampala Central",
+      "admin": "Dr. Sarah Nabatanzi",
+      "activePatients": 482,
+      "monthlyRevenue": 83500000,
+      "employees": 112,
+      "subscription": "enterprise",
+      "status": "Active",
+      "health": "Healthy"
+    },
+    {
+      "code": "HSP-002",
+      "name": "Gulu Referral Center",
+      "location": "Gulu Municipality",
+      "admin": "Dr. Okello Patrick",
+      "activePatients": 215,
+      "monthlyRevenue": 59600000,
+      "employees": 65,
+      "subscription": "professional",
+      "status": "Active",
+      "health": "Healthy"
+    },
+    {
+      "code": "HSP-003",
+      "name": "Entebbe Smart Clinic",
+      "location": "Entebbe Town",
+      "admin": "Dr. Grace Atwine",
+      "activePatients": 92,
+      "monthlyRevenue": 47700000,
+      "employees": 30,
+      "subscription": "clinic",
+      "status": "Active",
+      "health": "Healthy"
+    },
+    {
+      "code": "HSP-004",
+      "name": "Mbarara Medical Center",
+      "location": "Mbarara City",
+      "admin": "Dr. James Mugisha",
+      "activePatients": 180,
+      "monthlyRevenue": 48000000,
+      "employees": 58,
+      "subscription": "professional",
+      "status": "Active",
+      "health": "Degraded"
+    }
+  ],
+  "admin_iam_users": [
+    {
+      "id": "USR-8801",
+      "name": "John Admin",
+      "role": "Super Administrator",
+      "node": "Kampala Main",
+      "status": "Active",
+      "twoFA": "Enabled",
+      "lastActive": "10 mins ago"
+    },
+    {
+      "id": "USR-8802",
+      "name": "Dr. Jane Namubiru",
+      "role": "Medical Doctor",
+      "node": "Kampala Main",
+      "status": "Active",
+      "twoFA": "Enabled",
+      "lastActive": "2 hours ago"
+    },
+    {
+      "id": "USR-8803",
+      "name": "Ronald Kasule",
+      "role: ": "Lab Technician",
+      "node": "Kampala Main",
+      "status": "Active",
+      "twoFA": "Disabled",
+      "lastActive": "Today"
+    },
+    {
+      "id": "USR-8804",
+      "name": "Patience Kemigisha",
+      "role": "Pharmacist",
+      "node": "Kampala Main",
+      "status": "Active",
+      "twoFA": "Enabled",
+      "lastActive": "Yesterday"
+    },
+    {
+      "id": "USR-8805",
+      "name": "Allen Nakintu",
+      "role": "Nurse / Triage",
+      "node": "Kampala Main",
+      "status": "Suspended",
+      "twoFA": "Disabled",
+      "lastActive": "5 days ago"
+    }
+  ]
+}

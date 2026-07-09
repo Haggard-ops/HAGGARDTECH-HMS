@@ -1,0 +1,19 @@
+{
+  "name": "haggardtech-smartcare-ehos",
+  "version": "1.0.0",
+  "description": "HaggardTech SmartCare EHOS Enterprise Operating System Backend",
+  "license": "ISC",
+  "author": "haggard",
+  "type": "module",
+  "main": "server.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/verify.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
