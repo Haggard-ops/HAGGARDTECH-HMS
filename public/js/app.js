@@ -780,7 +780,7 @@ export function initApp() {
   if (!root) return;
 
   if (!isLoggedIn) {
-    renderLogin(root);
+    renderLanding(root);
     return;
   }
 
@@ -790,6 +790,50 @@ export function initApp() {
   }
 
   renderAppShell(root);
+}
+
+// Renders the public landing screen before authentication
+function renderLanding(root) {
+  root.innerHTML = `
+    <div class="login-page-wrapper" style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 2rem;">
+      <div class="glass-card" style="width: min(720px, 100%); padding: 2rem; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 1px solid rgba(255,255,255,0.12); box-shadow: 0 24px 60px rgba(2, 6, 23, 0.45);">
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem;">
+          <div style="width: 56px; height: 56px; border-radius: 16px; overflow: hidden; background: #fff; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.12);">
+            <img src="${getLogoUrl()}" alt="SmartCare Logo" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div>
+            <h1 style="margin: 0; font-size: 1.6rem; color: #fff; font-family: 'Space Grotesk', sans-serif;">SmartCare EHOS</h1>
+            <p style="margin: 0.25rem 0 0; color: var(--text-muted); font-size: 0.95rem;">Enterprise Hospital Operating System for modern healthcare delivery.</p>
+          </div>
+        </div>
+
+        <div style="display: grid; gap: 1rem; margin-top: 1.2rem;">
+          <div style="padding: 1rem 1.1rem; border-radius: 16px; background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.2);">
+            <h2 style="margin: 0 0 0.45rem; color: #fff; font-size: 1.1rem;">Secure and connected care operations</h2>
+            <p style="margin: 0; color: #cbd5e1; line-height: 1.5; font-size: 0.95rem;">Manage admissions, labs, pharmacy, billing, HR, and patient services from a single integrated workspace.</p>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+            <button id="landing-signin-btn" class="btn btn-primary" style="padding: 0.8rem 1rem; font-weight: 700;">Sign In to Continue</button>
+            <button id="landing-demo-btn" class="btn btn-outline" style="padding: 0.8rem 1rem; font-weight: 600;">View Demo Access</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+
+  const signInBtn = root.querySelector('#landing-signin-btn');
+  const demoBtn = root.querySelector('#landing-demo-btn');
+
+  if (signInBtn) {
+    signInBtn.addEventListener('click', () => renderLogin(root));
+  }
+
+  if (demoBtn) {
+    demoBtn.addEventListener('click', () => {
+      alert('Demo credentials are available on the sign-in screen. Use admin/admin for the default test account.');
+    });
+  }
 }
 
 // Renders the Authentication Gate Screen

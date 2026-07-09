@@ -1,4 +1,4 @@
-name: HaggardTech SmartCare EHOS CI
+name: HaggardTech SmartCare EHOS CI/CD
 
 on:
   push:
@@ -29,3 +29,27 @@ jobs:
 
     - name: Run Test Verification Suite
       run: npm test
+
+  deploy:
+    name: Deploy to Production
+    needs: build-and-test
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+
+    steps:
+      - name: Deploy Application
+        env:
+          DEPLOY_URL: ${{ vars.DEPLOY_URL }}
+          DEPLOY_HOOK_URL: ${{ vars.DEPLOY_HOOK_URL }}
+        run: |
+          if [ -n "$DEPLOY_HOOK_URL" ]; then
+            echo "Deploying to configured deployment hook..."
+            curl -fsS -X POST "$DEPLOY_HOOK_URL"
+          elif [ -n "$DEPLOY_URL" ]; then
+            echo "Deploying to $DEPLOY_URL"
+            curl -fsS "$DEPLOY_URL"
+          else
+            echo "No deployment target configured. Skipping deploy."
+          fi
